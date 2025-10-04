@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI/ML Birthday Predictor 🎂</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="floating" style="font-size: 3rem;">🎂</div>
+    <div class="floating" style="font-size: 4rem;">🎉</div>
+    <div class="floating" style="font-size: 2.5rem;">🎁</div>
+
+    <div class="container">
+        <header>
+            <h1>🤖 AI/ML Birthday Predictor 🎂</h1>
+            <p class="tagline">Powered by AI 🤖, trained by Jahnvi 😎 — hope you like it! 🥳</p>
+        </header>
+
+        <div class="left-panel">
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+            </div>
+
+            <div class="vibe-meter">
+                <div class="vibe-label">Today's Vibe Level</div>
+                <div class="vibe-bar">
+                    <div class="vibe-fill" id="vibe-fill"></div>
+                    <div class="vibe-text" id="vibe-text">Click Check Vibe!</div>
+                </div>
+                <button onclick="checkVibe()" style="margin-top: 10px; padding: 10px 20px;">
+                    <span>🎵 Check Vibe</span>
+                </button>
+            </div>
+
+            <div class="error-message" id="error-message">
+                User not found in database. Please try again.
+            </div>
+
+            <div class="button-container">
+                <button class="predict-btn" onclick="validateAndPredict()">
+                    <span>🔮 Predict My Birthday</span>
+                </button>
+                <button onclick="showSurprise()">
+                    <span>🎁 Special Surprise</span>
+                </button>
+                <button onclick="resetAll()">
+                    <span>🔄 Reset</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <h2>Prediction Results</h2>
+            <div class="output-container">
+                <div class="output" id="output">Click "Predict My Birthday" to begin the analysis...</div>
+            </div>
+            <div class="final" id="final"></div>
+        </div>
+
+        <div class="celebration-section">
+            <div class="celebration-item">
+                <h3>Days Since Last Birthday</h3>
+                <div class="days-counter" id="days-counter">0</div>
+                <p>Every day full of happiness! 🎉</p>
+            </div>
+            <div class="celebration-item">
+                <h3>Today's Special Emoji</h3>
+                <div class="emoji-display" id="special-emoji">🎂</div>
+            </div>
+            <div class="celebration-item">
+                <h3>Birthday Wish</h3>
+                <p>May your day be filled with joy and laughter!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
